@@ -1,0 +1,86 @@
+[
+    {
+        "id": 1,
+        "name": "Bhargavi",
+        "marks": {
+            "math": 95,
+            "science": 90,
+            "english": 92,
+            "computer": 98
+        },
+        "total": 375,
+        "percentage": 93.75,
+        "grade": "A+",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Sincere@april.biz",
+            "phone": "1-770-736-8031 x56442",
+            "city": "Gwenborough",
+            "company": "Romaguera-Crona",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 2,
+        "name": "Ram",
+        "marks": {
+            "math": 75,
+            "science": 80,
+            "english": 70,
+            "computer": 85
+        },
+        "total": 310,
+        "percentage": 77.5,
+        "grade": "B",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Shanna@melissa.tv",
+            "phone": "010-692-6593 x09125",
+            "city": "Wisokyburgh",
+            "company": "Deckow-Crist",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 3,
+        "name": "Sita",
+        "marks": {
+            "math": 88,
+            "science": 92,
+            "english": 90,
+            "computer": 95
+        },
+        "total": 365,
+        "percentage": 91.25,
+        "grade": "A+",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Nathan@yesenia.net",
+            "phone": "1-463-123-4447",
+            "city": "McKenziehaven",
+            "company": "Romaguera-Jacobson",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 4,
+        "name": "John",
+        "marks": {
+            "math": 45,
+            "science": 50,
+            "english": 55,
+            "computer": 40
+        },
+        "total": 190,
+        "percentage": 47.5,
+        "grade": "F",
+        "result": "Fail",
+        "extra_info": {
+            "email": "Julianne.OConner@kory.org",
+            "phone": "493-170-9623 x156",
+            "city": "South Elvis",
+            "company": "Robel-Corkery",
+            "data_source": "API"
+        }
+    }
+]
